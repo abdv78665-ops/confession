@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>One Thing I Wanted to Say</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff6a88, #ff99ac, #ffc3a0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  background: #fff;
+  padding: 40px 35px;
+  max-width: 420px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,.25);
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 26px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.rx {
+  text-align: left;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.rx b {
+  color: #e63946;
+}
+
+/* NEW: Prognosis style */
+.prognosis {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(255, 77, 109, 0.12), rgba(255, 182, 193, 0.25));
+  font-weight: 700;
+  color: #7a1f35;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div id="intro">
+    <h2>একটা কথা আছে…</h2>
+    <p>
+      চুপচাপ রেখে দিয়েছিলাম।<br>
+      আজ একটু সাহস করে বলি?
+    </p>
+    <button onclick="reveal()">Tap to Reveal</button>
+  </div>
+
+  <div id="confession" class="hidden">
+    <h2>💊 Prescription</h2>
+
+    <div class="rx">
+      <b>Patient:</b> My heart<br>
+      <b>Condition:</b> Long-term attraction<br>
+      <b>Trigger:</b> Novinboron day<br><br>
+
+      <b>Symptoms:</b><br>
+      – Seeing you once makes the day better<br>
+      – Missing you without any reason<br><br>
+
+      <b>Diagnosis:</b><br>
+      Quiet love (no expectations involved)<br><br>
+
+      <b>Prescription:</b><br>
+      – Your smile<br>
+      – Your happiness<br>
+      – Your glow<br><br>
+
+      <b>Dosage:</b><br>
+      Everyday, from a distance<br><br>
+
+      <b>Note:</b><br>
+      I know this love may never be returned,<br>
+      but it will remain sincere, silent, and respectful.<br><br>
+
+      <b>Doctor’s advice:</b><br>
+      Stay happy.<br>
+      Stay kind.<br>
+      Stay exactly the way you are.
+    </div>
+
+    <!-- ✅ NEW Added Line -->
+    <div class="prognosis">
+      Prognosis ভালো না জেনেও, আমি এই অনুভূতির চিকিৎসা বন্ধ করবো না—তোমাকে ভালোবেসে যাবো।
+    </div>
+
+  </div>
+</div>
+
+<script>
+function reveal() {
+  document.getElementById("intro").style.display = "none";
+  document.getElementById("confession").style.display = "block";
+}
+</script>
+
+</body>
+</html>
